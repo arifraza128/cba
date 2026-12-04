@@ -1,0 +1,15 @@
+Cloud computing provides computing resources over the internet.
+Cloud platforms provide virtual machines, storage, networks, and databases.
+A virtual machine is a software-based computer that runs an operating system.
+AWS provides services such as EC2, S3, and VPC.
+Azure provides virtual machines, virtual networks, and cloud storage.
+Docker packages applications into containers.
+Kubernetes manages containerized applications.
+DevOps combines software development and operations.
+Continuous integration helps developers test code frequently.
+Machine learning learns patterns from data.
+A neural network contains layers of trainable parameters.
+A prediction model uses previous information to estimate the next output.
+A language model predicts the next character or token in a sequence.
+The model learns by comparing its predictions with the correct answer.
+Training adjusts the model weights to reduce prediction error.
